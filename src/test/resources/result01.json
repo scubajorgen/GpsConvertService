@@ -1,0 +1,32 @@
+{
+  "deviceName" : "Test Device",
+  "fileName" : "test.ozi",
+  "compressionMaxError" : 0.3,
+  "compression" : false,
+  "date" : "2026-03-19T19:20:33Z",
+  "description" : "Test",
+  "end_datetime" : "2026-03-19T19:20:36Z",
+  "invalidCoordinates" : 0,
+  "segmentList" : [ {
+    "numberOfTrackPoints" : 3,
+    "numberOfTrackPointsCompressed" : 0,
+    "numberOfTrackPointsUncompressed" : 3,
+    "trackPoints" : [ {
+      "datetime" : "2026-03-19T19:20:33Z",
+      "lat" : 28.921596,
+      "lon" : -13.65503
+    }, {
+      "datetime" : "2026-03-19T19:20:34Z",
+      "lat" : 28.921568,
+      "lon" : -13.655909
+    }, {
+      "datetime" : "2026-03-19T19:20:36Z",
+      "lat" : 28.92091,
+      "lon" : -13.65592
+    } ]
+  } ],
+  "smoothing" : false,
+  "start_date" : "20260319",
+  "validCoordinates" : 0,
+  "waypoints" : [ ]
+}
